@@ -1,0 +1,40 @@
+﻿"Identifiant produit";"Nom Produit";"Ingrédients déclarés";"Corrections (FR)"
+"33766";"Ravioli ricotta-épinard, sauce tomate";"Ravioli ricotta épinard 60% (pâte 55% (farine de **BLE**, **OEUFS**, semoule de **BLE** dur, eau), farce 45% (ricotta 52% (lactosérum de bovin et ovin, **LAIT**, sel), Parmigiano Reggiano AOP 9.5% (**LAIT**, sel, présure), épinard 19%, pomme de terre déshydratée, sel, muscade, farine de riz)), sauce tomate 30% (pulpe de tomate, huile d'olive, basilic, oignon, tomate double concentré, ail,sel, poivre ), crème fraiche 7.7% (**LAIT**), basilic 1.4%, parmesan 0.9% (**LAIT**, sel,présure)";"• Cohérence nom/ingrédients: éléments du nom non retrouvés → ricotta-épinard.
+• Pourcentages: vérifier que TOUT ingrédient >2% indique son % (exigence Foodles).
+• Pourcentages: somme des ingrédients principaux ≈ 98% ±2 attendue (actuel 280.5%).
+• Ordre des ingrédients: non décroissant (vérifier l'ordre du + au - présent).
+• Lait >50%: préciser le traitement (cru/thermisé/pasteurisé)."
+"33767";"Gnocchi alla tartufata";"Gnocchi à la pomme de terre 66.6% (semoule de BLE dur, pommes de terre 33%, eau, sel), crème fraîche 21.3% (LAIT), Tartufata 7.7% (champignons (agraius bisporus), huile de tournesol 10%, huile d'olive extra vierge 6%, truffe d'été 5% (tuber aestivum vitt), olives noires, sel, arôme), huile de tournesol 2.3%, parmesan 1.5% (LAIT, sel, présure), fleur de sel 0.6%.";"• Mettre l'allergène « LAIT » en **MAJUSCULES** entre ** dans la liste d'ingrédients.
+• Cohérence nom/ingrédients: éléments du nom non retrouvés → alla.
+• Pourcentages: somme des ingrédients principaux ≈ 98% ±2 attendue (actuel 154.0%).
+• Ordre des ingrédients: non décroissant (vérifier l'ordre du + au - présent).
+• Lait >50%: préciser le traitement (cru/thermisé/pasteurisé)."
+"33836";"Spaghetti cacio e pepe (poivre)";"Spaghetti 48.9% (semoule de **BLE** dur de qualité supérieure), crème 24.4% (crème de **LAIT** pasteurisée), eau 13.3%, pecorino 6.0% (**LAIT** de brebis, sel, présure), parmesan 6.0% (**LAIT**, sel, présure), huile de tournesol 0.89%, sel 0.22%, poivre 0.22%.";"• Cohérence nom/ingrédients: éléments du nom non retrouvés → cacio, pepe."
+"33837";"Lasagnes Bolognaises, pâtes fraîches aux épinards";"Sauce bolognaise 47.5% (pulpe de tomate, viande hachée de boeuf 30% MG (origine France), huile d'olive, tomate, oignon, carotte, sel, ail, poivre), sauce béchamel 27.5% (**LAIT** entier pasteurisé, **BEURRE** (crème pasteurisée), farine de **BLE**, sel, noix de muscade, poivre), pâtes fraiches aux **OEUFS** et épinards 22.5% (semoule de **BLE** dur, **OEUFS** 18.5%, épinards déshydratés), **PARMESAN** 2.5% (**LAIT** de vache, sel, présure)";"• Cohérence nom/ingrédients: éléments du nom non retrouvés → fraîches, lasagnes.
+• Pourcentages: vérifier que TOUT ingrédient >2% indique son % (exigence Foodles).
+• Pourcentages: somme des ingrédients principaux ≈ 98% ±2 attendue (actuel 148.5%).
+• Origine: indiquer le pays pour viandes/volailles."
+"34226";"Penne aux 4 fromages";"Penne 55.3% (semoule de BLE dur, eau), CREME de fromage 29% (Fromages 25% (LAIT), GORGONZOLA 6.25% (LAIT de vache, sel, présure, pénicillium), TALLEGIO 6.25% (LAIT de vache, sel, présure), GRANA PADANO 6.25% ((LAIT de vache, sel, présure), EDAM 6.25% (LAIT de vache, sel, préssure), LAIT, CREME, farine de BLE tendre, huile de tournesol, sel, poivre), crème fraîche 6.8% (LAIT), eau 6.8%, huile de tournesol 1%, persil frais 0.8%, sel 0.3%";"• Mettre l'allergène « LAIT » en **MAJUSCULES** entre ** dans la liste d'ingrédients.
+• Pourcentages: somme des ingrédients principaux ≈ 98% ±2 attendue (actuel 150.0%).
+• Ordre des ingrédients: non décroissant (vérifier l'ordre du + au - présent).
+• Lait >50%: préciser le traitement (cru/thermisé/pasteurisé)."
+"34235";"Lasagnes chèvre-épinards";"Epinard 28.6%, sauce béchamel 21% (**LAIT** entier pasteurisé, **BEURRE** (**CRÈME** pasteurisée, **LAIT**), farine de **BLÉ**, sel, noix de muscade, poivre), sauce tomate 19% (pulpe de tomate, huile d'olive, basilic, oignon, tomate double concentré, ail, sel, poivre), pâte à lasagne fraîche aux **OEUFS** 13% (semoule de **BLÉ** dur, **OEUF** 18.5%, eau), **FROMAGE** de chèvre 8.6% (**LAIT** de chèvre pasteurisé, sel, présure), crème fraîche 7.1% (**LAIT**), **PARMESAN** 2% (**LAIT**, sel, présure), ail 0.7%";"• Cohérence nom/ingrédients: éléments du nom non retrouvés → chèvre-épinards.
+• Pourcentages: vérifier que TOUT ingrédient >2% indique son % (exigence Foodles).
+• Pourcentages: somme des ingrédients principaux ≈ 98% ±2 attendue (actuel 118.5%).
+• Ordre des ingrédients: non décroissant (vérifier l'ordre du + au - présent)."
+"36578";"Risotto aux champignons";"riso 39.1% (riz,eau), sauce aux cèpes 28.8% (champignons de paris 24%, huile de graine tournesol, cèpes 9.5%, LAIT entier frais pasteurisé, CREME fraîche, PARMESAN, farine de BLE tendre , ail, persil, sel, cèpes en poudre, fécule de pomme de terre, poivre), crème liquide 10.% (crème de LAIT pasteurisée), parmesan 4.8% (LAIT de vache,sel,presure), BEURRE 1.8% (crème pasteurisée, ferments lactiques (dont LAIT)), persil 1%, sel 0.3%, ail 0.3%, tartufata 0.3% ( Champignons (agarius bisporus), huile de tournesol 10%, huile d'olive vierge extra 6%, truffe d'été (tuber aestivum vitt), olives noires, sel, aromes), poivre 0.1%";"• Mettre l'allergène « LAIT » en **MAJUSCULES** entre ** dans la liste d'ingrédients.
+• Additifs autorisés tolérés (seulement en SOUS-ingrédients) → E406.
+• Cohérence nom/ingrédients: éléments du nom non retrouvés → risotto.
+• Pourcentages: somme des ingrédients principaux ≈ 98% ±2 attendue (actuel 126.0%).
+• Ordre des ingrédients: non décroissant (vérifier l'ordre du + au - présent)."
+"36579";"Spaghetti all'arrabbiata";"Spaghetti 57.5% (semoule de **BLE** dur, eau), sauce tomate 37.8% (pulpe de tomate, huile d'olive, basilic, oignon, double concentré de tomate, ail, sel, poivre), **PARMESAN** 2.5% (**LAIT** de vache, sel, présure), huile de tournesol 0.8%, ail 0.8%, sel 0.5%, piment 0.1%, poivre 0.05%";"• Cohérence nom/ingrédients: éléments du nom non retrouvés → all'arrabbiata.
+• Lait >50%: préciser le traitement (cru/thermisé/pasteurisé)."
+"36580";"Gnocchis à la bolognaise, mozzarella";"Gnocchi à la pomme de terre 56% ( semoule de BLE dur italien, pomme de terre 33%, eau, sel), sauce bolognaise 34.2% (pulpe de tomate, viande de boeuf hachée 30% MG (origine UE), huile d'olive, tomate, oignon, carotte, sel, ail, poivre), MOZZARELLA DI BUFFALA 5.5%( LAIT  pasteurisé de bufflonne, sel, présure), huile de tournesol 3%, basilic 0.8%, sel 0.5%";"• Mettre l'allergène « LAIT » en **MAJUSCULES** entre ** dans la liste d'ingrédients.
+• Pourcentages: somme des ingrédients principaux ≈ 98% ±2 attendue (actuel 163.0%).
+• Ordre des ingrédients: non décroissant (vérifier l'ordre du + au - présent).
+• Origine: indiquer le pays pour viandes/volailles.
+• Nettoyer la ponctuation et les espaces en double dans la liste d'ingrédients."
+"36581";"Ravioli ricotta-épinards, sauce au parmesan AOP";"Ravioli ricotta épinard 57.4% (pate 55% (farine de BLE tendre, OEUF, semoule de BLE dur, eau), farce 45% (ricotta 52% (LACTOSERUM ovin et bovin, LAIT, sel), Parmigiano reggiano 19.5% (LAIT, sel, présre), épinard 19%, pomme de terre déshydratée, sel, muscade, farine de riz)), crème liquide (créme de LAIT pasteurisée 30% MG), LAIT entier pasteurisé 12.8%, parmesan 8.5% (LAIT de vache, sel, présure), eau de cuisson 4.3%, poivre 0.1%";"• Mettre l'allergène « LAIT » en **MAJUSCULES** entre ** dans la liste d'ingrédients.
+• Cohérence nom/ingrédients: éléments du nom non retrouvés → aop, ricotta-épinards.
+• Pourcentages: somme des ingrédients principaux ≈ 98% ±2 attendue (actuel 303.6%).
+• Ordre des ingrédients: non décroissant (vérifier l'ordre du + au - présent)."
